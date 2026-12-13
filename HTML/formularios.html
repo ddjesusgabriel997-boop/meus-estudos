@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <header>
+        <h1>Formulários</h1>
+    </header>
+    <main>
+        <section class="create form">
+            <p>Os formulários são uma estrutura, onde é possivel coletar os dados dos usuários, como e-mail, senhas etc.</p>
+            <form>
+                <div class="label-texto">
+                    <label for="nome-de-usuario">Nome de usuário</label>
+                </div>
+                <div class="campo-nome">
+                    <input id="nome-de-usuario" name="nome" value="" placeholder="Digite um usuário" required type="text">
+                </div>
+                <div class="label-senha">
+                    <label for="senha" >Senha</label>
+                </div>
+                <div class="campo-senha">
+                    <input id="senha" name="senha" value="" placeholder="Digite uma senha" required type="password">
+                </div>
+                <div class="label-email">
+                    <label for="email">E-mail</label>
+                </div>
+                <div class="campo-email">
+                    <input id="email" name="email" value="" placeholder="Digite seu email" required type="email">
+                </div>
+                <br>
+                <div class="termos">
+                    <input id="concordo" name="checkbox" value="concordo-com-os-termos" required type="checkbox">
+                    <label for="concordo">Concordo com os Termos de Condição</label>
+                </div>
+                <br>
+                <div class="submit">
+                    <input type="submit" value="Criar conta">
+                </div>     
+            </form>
+        </section>
+    </main>
+</body>
+</html>
